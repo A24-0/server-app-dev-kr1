@@ -15,6 +15,13 @@
 ```bash
 uvicorn app:app --reload
 ```
+
+или
+
+```bash
+python3 -m uvicorn app:app --reload
+```
+
 Откройте http://localhost:8000 — вернётся `{"message": "Добро пожаловать в моё приложение FastAPI!"}`.  
 Если в `app.py` переименуете переменную `app` в `application`, запуск: `uvicorn app:application --reload`.
 
@@ -22,6 +29,13 @@ uvicorn app:app --reload
 ```bash
 uvicorn main:app --reload
 ```
+
+или
+
+```bash
+python3 -m uvicorn main:app --reload
+```
+
 Откройте http://localhost:8000 — отобразится HTML-страница.
 
 ## Реализованные маршруты
